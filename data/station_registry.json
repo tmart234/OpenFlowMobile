@@ -1,6 +1,6 @@
 {
   "encoder_window_end_offset_days": 3,
-  "generated_utc": "2026-05-18T18:01:23Z",
+  "generated_utc": "2027-01-01T15:29:50Z",
   "schema_version": 1,
   "sites": {
     "DWR:ARKCANCO": {
@@ -76,9 +76,9 @@
       "ghcnd_distance_km": 19.98,
       "ghcnd_id": "USC00053307",
       "huc8": "14010005",
-      "lat": 39.1327434,
-      "lon": -109.02707585,
-      "name": "COLORADO RIVER NEAR COLORADO-UTAH STATE LINE",
+      "lat": 39.132742,
+      "lon": -109.027075,
+      "name": "COLORADO RIVER NEAR COLORADO- UTAH STATE LINE",
       "notes": [],
       "site_id": "09163500",
       "snotel_triplets": [
